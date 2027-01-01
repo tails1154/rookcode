@@ -36,7 +36,7 @@ jobs:
           cp target/release/rookcode target/release/rookcode-linux-x86_64
           cp target/x86_64-pc-windows-gnu/release/rookcode.exe target/release/rookcode-windows-x86_64.exe
       - name: Publish GitHub release
-        uses: softprops/action-gh-release@v2
+        uses: softprops/action-gh-release@v3
         with:
           tag_name: ${{ inputs.tag || github.ref_name }}
           generate_release_notes: true
