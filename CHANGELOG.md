@@ -1,5 +1,15 @@
 # Changelog
 
+## 1.3.2 — 2027-01-02
+
+### Fixed
+
+- Fixed the Web UI startup syntax error caused by a nested `<script>` tag.
+
+### Changed
+
+- Refreshed the locked Rust dependencies.
+
 ## 1.3.1 — 2026-12-18
 
 ### Added
